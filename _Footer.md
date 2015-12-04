@@ -1,1 +1,1 @@
-What exactly is "Lewd?" Well, that's a pretty broad topic.
+Unix is user friendly. It's just VERY particular who it makes friends with.
